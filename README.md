@@ -1,5 +1,5 @@
-# Your Project's Title...
-Your project's description...
+AEM EDS Project for RACQ Website and Portal
+
 
 ## Environments
 <<<<<<< HEAD
@@ -111,4 +111,7 @@ The AEM Forms runtime core libraries (`@aemforms/af-core` and `@aemforms/af-form
 
 5. **Verify the Update**
    - Check that files in `blocks/form/rules/model/` have been updated
+<<<<<<< HEAD
 >>>>>>> 582c3ca (Initial commit)
+=======
+>>>>>>> 27f96d7 (Update README.md)
